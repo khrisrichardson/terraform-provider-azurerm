@@ -23,37 +23,31 @@ func (DataBoxEdgeOrderV0ToV1) Schema() map[string]*pluginsdk.Schema {
 		"device_name": {
 			Type:     pluginsdk.TypeString,
 			Required: true,
-			ForceNew: true,
 		},
 
 		"resource_group_name": {
 			Type:     pluginsdk.TypeString,
 			Required: true,
-			ForceNew: true,
 		},
 
 		"contact": {
 			Type:     pluginsdk.TypeList,
 			Required: true,
-			MaxItems: 1,
 			Elem: &pluginsdk.Resource{
 				Schema: map[string]*pluginsdk.Schema{
 					"company_name": {
 						Type:     pluginsdk.TypeString,
 						Required: true,
-						ForceNew: true,
 					},
 
 					"name": {
 						Type:     pluginsdk.TypeString,
 						Required: true,
-						ForceNew: true,
 					},
 
 					"emails": {
 						Type:     pluginsdk.TypeSet,
 						Required: true,
-						ForceNew: true,
 						Elem: &pluginsdk.Schema{
 							Type: pluginsdk.TypeString,
 						},
@@ -62,7 +56,6 @@ func (DataBoxEdgeOrderV0ToV1) Schema() map[string]*pluginsdk.Schema {
 					"phone_number": {
 						Type:     pluginsdk.TypeString,
 						Required: true,
-						ForceNew: true,
 					},
 				},
 			},
@@ -102,13 +95,11 @@ func (DataBoxEdgeOrderV0ToV1) Schema() map[string]*pluginsdk.Schema {
 		"shipment_address": {
 			Type:     pluginsdk.TypeList,
 			Required: true,
-			MaxItems: 1,
 			Elem: &pluginsdk.Resource{
 				Schema: map[string]*pluginsdk.Schema{
 					"address": {
 						Type:     pluginsdk.TypeList,
 						Required: true,
-						MaxItems: 3,
 						Elem: &pluginsdk.Schema{
 							Type: pluginsdk.TypeString,
 						},
@@ -117,25 +108,21 @@ func (DataBoxEdgeOrderV0ToV1) Schema() map[string]*pluginsdk.Schema {
 					"city": {
 						Type:     pluginsdk.TypeString,
 						Required: true,
-						ForceNew: true,
 					},
 
 					"country": {
 						Type:     pluginsdk.TypeString,
 						Required: true,
-						ForceNew: true,
 					},
 
 					"state": {
 						Type:     pluginsdk.TypeString,
 						Required: true,
-						ForceNew: true,
 					},
 
 					"postal_code": {
 						Type:     pluginsdk.TypeString,
 						Required: true,
-						ForceNew: true,
 					},
 				},
 			},

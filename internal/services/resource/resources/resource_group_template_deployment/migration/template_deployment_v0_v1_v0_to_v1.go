@@ -21,36 +21,30 @@ func (t TemplateDeploymentV0ToV1) Schema() map[string]*pluginsdk.Schema {
 		"name": {
 			Type:     pluginsdk.TypeString,
 			Required: true,
-			ForceNew: true,
 		},
 
 		"resource_group_name": {
 			Type:     pluginsdk.TypeString,
 			Required: true,
-			ForceNew: true,
 		},
 
 		"template_body": {
-			Type:      pluginsdk.TypeString,
-			Optional:  true,
-			Computed:  true,
-			StateFunc: pluginsdk.NormalizeJson,
+			Type:     pluginsdk.TypeString,
+			Optional: true,
+			Computed: true,
 		},
 
 		"parameters": {
-			Type:          pluginsdk.TypeMap,
-			Optional:      true,
-			ConflictsWith: []string{"parameters_body"},
+			Type:     pluginsdk.TypeMap,
+			Optional: true,
 			Elem: &pluginsdk.Schema{
 				Type: pluginsdk.TypeString,
 			},
 		},
 
 		"parameters_body": {
-			Type:          pluginsdk.TypeString,
-			Optional:      true,
-			StateFunc:     pluginsdk.NormalizeJson,
-			ConflictsWith: []string{"parameters"},
+			Type:     pluginsdk.TypeString,
+			Optional: true,
 		},
 
 		"deployment_mode": {
